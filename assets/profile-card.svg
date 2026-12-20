@@ -602,7 +602,7 @@
                 </rect>
 
                 <rect x="236" y="604" width="10" height="10" rx="2"
-                      fill="#161B22" stroke="#21262D">
+                      fill="#006D32" stroke="#26A641">
                   <animate attributeName="opacity" values="0.82;1;0.82" dur="3.8s" begin="0.23s" repeatCount="indefinite"/>
                 </rect>
 
@@ -637,12 +637,12 @@
                 </rect>
 
                 <rect x="250" y="604" width="10" height="10" rx="2"
-                      fill="#006D32" stroke="#26A641">
+                      fill="#161B22" stroke="#21262D">
                   <animate attributeName="opacity" values="0.82;1;0.82" dur="3.8s" begin="0.25s" repeatCount="indefinite"/>
                 </rect>
 
                 <rect x="250" y="617" width="10" height="10" rx="2"
-                      fill="#161B22" stroke="#21262D">
+                      fill="#0E4429" stroke="#26A641">
                   <animate attributeName="opacity" values="0.82;1;0.82" dur="3.8s" begin="0.28s" repeatCount="indefinite"/>
                 </rect>
 
@@ -677,7 +677,7 @@
                 </rect>
 
                 <rect x="264" y="617" width="10" height="10" rx="2"
-                      fill="#0E4429" stroke="#26A641">
+                      fill="#161B22" stroke="#21262D">
                   <animate attributeName="opacity" values="0.82;1;0.82" dur="3.8s" begin="0.30s" repeatCount="indefinite"/>
                 </rect>
 
@@ -702,7 +702,7 @@
                 </rect>
 
                 <rect x="264" y="682" width="10" height="10" rx="2"
-                      fill="#161B22" stroke="#21262D">
+                      fill="#0E4429" stroke="#26A641">
                   <animate attributeName="opacity" values="0.82;1;0.82" dur="3.8s" begin="0.45s" repeatCount="indefinite"/>
                 </rect>
 
@@ -737,7 +737,7 @@
                 </rect>
 
                 <rect x="278" y="682" width="10" height="10" rx="2"
-                      fill="#0E4429" stroke="#26A641">
+                      fill="#006D32" stroke="#26A641">
                   <animate attributeName="opacity" values="0.82;1;0.82" dur="3.8s" begin="0.47s" repeatCount="indefinite"/>
                 </rect>
 
@@ -772,7 +772,7 @@
                 </rect>
 
                 <rect x="292" y="682" width="10" height="10" rx="2"
-                      fill="#006D32" stroke="#26A641">
+                      fill="#161B22" stroke="#21262D">
                   <animate attributeName="opacity" values="0.82;1;0.82" dur="3.8s" begin="0.49s" repeatCount="indefinite"/>
                 </rect>
 
@@ -787,7 +787,7 @@
                 </rect>
 
                 <rect x="306" y="630" width="10" height="10" rx="2"
-                      fill="#161B22" stroke="#21262D">
+                      fill="#006D32" stroke="#26A641">
                   <animate attributeName="opacity" values="0.82;1;0.82" dur="3.8s" begin="0.38s" repeatCount="indefinite"/>
                 </rect>
 
@@ -822,7 +822,7 @@
                 </rect>
 
                 <rect x="320" y="630" width="10" height="10" rx="2"
-                      fill="#006D32" stroke="#26A641">
+                      fill="#161B22" stroke="#21262D">
                   <animate attributeName="opacity" values="0.82;1;0.82" dur="3.8s" begin="0.40s" repeatCount="indefinite"/>
                 </rect>
 
@@ -902,17 +902,17 @@
                 </rect>
 
                 <rect x="348" y="656" width="10" height="10" rx="2"
-                      fill="#161B22" stroke="#21262D">
+                      fill="#26A641" stroke="#39D353">
                   <animate attributeName="opacity" values="0.82;1;0.82" dur="3.8s" begin="0.50s" repeatCount="indefinite"/>
                 </rect>
 
                 <rect x="348" y="669" width="10" height="10" rx="2"
-                      fill="#161B22" stroke="#21262D">
+                      fill="#39D353" stroke="#39D353">
                   <animate attributeName="opacity" values="0.82;1;0.82" dur="3.8s" begin="0.53s" repeatCount="indefinite"/>
                 </rect>
 
                 <rect x="348" y="682" width="10" height="10" rx="2"
-                      fill="#161B22" stroke="#21262D">
+                      fill="#0E4429" stroke="#26A641">
                   <animate attributeName="opacity" values="0.82;1;0.82" dur="3.8s" begin="0.56s" repeatCount="indefinite"/>
                 </rect>
 
@@ -937,22 +937,22 @@
                 </rect>
 
                 <rect x="362" y="656" width="10" height="10" rx="2"
-                      fill="#26A641" stroke="#39D353">
+                      fill="#161B22" stroke="#21262D">
                   <animate attributeName="opacity" values="0.82;1;0.82" dur="3.8s" begin="0.52s" repeatCount="indefinite"/>
                 </rect>
 
                 <rect x="362" y="669" width="10" height="10" rx="2"
-                      fill="#39D353" stroke="#39D353">
+                      fill="#161B22" stroke="#21262D">
                   <animate attributeName="opacity" values="0.82;1;0.82" dur="3.8s" begin="0.55s" repeatCount="indefinite"/>
                 </rect>
 
                 <rect x="362" y="682" width="10" height="10" rx="2"
-                      fill="#0E4429" stroke="#26A641">
+                      fill="#161B22" stroke="#21262D">
                   <animate attributeName="opacity" values="0.82;1;0.82" dur="3.8s" begin="0.58s" repeatCount="indefinite"/>
                 </rect>
 
                 <rect x="376" y="604" width="10" height="10" rx="2"
-                      fill="#161B22" stroke="#21262D">
+                      fill="#0E4429" stroke="#26A641">
                   <animate attributeName="opacity" values="0.82;1;0.82" dur="3.8s" begin="0.41s" repeatCount="indefinite"/>
                 </rect>
 
@@ -972,27 +972,27 @@
                 </rect>
 
                 <rect x="376" y="656" width="10" height="10" rx="2"
-                      fill="#161B22" stroke="#21262D">
+                      fill="#006D32" stroke="#26A641">
                   <animate attributeName="opacity" values="0.82;1;0.82" dur="3.8s" begin="0.53s" repeatCount="indefinite"/>
                 </rect>
 
                 <rect x="376" y="669" width="10" height="10" rx="2"
-                      fill="#161B22" stroke="#21262D">
+                      fill="#006D32" stroke="#26A641">
                   <animate attributeName="opacity" values="0.82;1;0.82" dur="3.8s" begin="0.56s" repeatCount="indefinite"/>
                 </rect>
 
                 <rect x="376" y="682" width="10" height="10" rx="2"
-                      fill="#161B22" stroke="#21262D">
+                      fill="#0E4429" stroke="#26A641">
                   <animate attributeName="opacity" values="0.82;1;0.82" dur="3.8s" begin="0.59s" repeatCount="indefinite"/>
                 </rect>
 
                 <rect x="390" y="604" width="10" height="10" rx="2"
-                      fill="#0E4429" stroke="#26A641">
+                      fill="#39D353" stroke="#39D353">
                   <animate attributeName="opacity" values="0.82;1;0.82" dur="3.8s" begin="0.43s" repeatCount="indefinite"/>
                 </rect>
 
                 <rect x="390" y="617" width="10" height="10" rx="2"
-                      fill="#161B22" stroke="#21262D">
+                      fill="#006D32" stroke="#26A641">
                   <animate attributeName="opacity" values="0.82;1;0.82" dur="3.8s" begin="0.46s" repeatCount="indefinite"/>
                 </rect>
 
@@ -1002,32 +1002,32 @@
                 </rect>
 
                 <rect x="390" y="643" width="10" height="10" rx="2"
-                      fill="#161B22" stroke="#21262D">
+                      fill="#39D353" stroke="#39D353">
                   <animate attributeName="opacity" values="0.82;1;0.82" dur="3.8s" begin="0.52s" repeatCount="indefinite"/>
                 </rect>
 
                 <rect x="390" y="656" width="10" height="10" rx="2"
-                      fill="#006D32" stroke="#26A641">
+                      fill="#161B22" stroke="#21262D">
                   <animate attributeName="opacity" values="0.82;1;0.82" dur="3.8s" begin="0.55s" repeatCount="indefinite"/>
                 </rect>
 
                 <rect x="390" y="669" width="10" height="10" rx="2"
-                      fill="#006D32" stroke="#26A641">
+                      fill="#161B22" stroke="#21262D">
                   <animate attributeName="opacity" values="0.82;1;0.82" dur="3.8s" begin="0.58s" repeatCount="indefinite"/>
                 </rect>
 
                 <rect x="390" y="682" width="10" height="10" rx="2"
-                      fill="#0E4429" stroke="#26A641">
+                      fill="#161B22" stroke="#21262D">
                   <animate attributeName="opacity" values="0.82;1;0.82" dur="3.8s" begin="0.61s" repeatCount="indefinite"/>
                 </rect>
 
                 <rect x="404" y="604" width="10" height="10" rx="2"
-                      fill="#39D353" stroke="#39D353">
+                      fill="#161B22" stroke="#21262D">
                   <animate attributeName="opacity" values="0.82;1;0.82" dur="3.8s" begin="0.45s" repeatCount="indefinite"/>
                 </rect>
 
                 <rect x="404" y="617" width="10" height="10" rx="2"
-                      fill="#006D32" stroke="#26A641">
+                      fill="#161B22" stroke="#21262D">
                   <animate attributeName="opacity" values="0.82;1;0.82" dur="3.8s" begin="0.48s" repeatCount="indefinite"/>
                 </rect>
 
@@ -1037,7 +1037,7 @@
                 </rect>
 
                 <rect x="404" y="643" width="10" height="10" rx="2"
-                      fill="#39D353" stroke="#39D353">
+                      fill="#161B22" stroke="#21262D">
                   <animate attributeName="opacity" values="0.82;1;0.82" dur="3.8s" begin="0.54s" repeatCount="indefinite"/>
                 </rect>
 
@@ -1662,17 +1662,17 @@
                 </rect>
 
                 <rect x="656" y="630" width="10" height="10" rx="2"
-                      fill="#161B22" stroke="#21262D">
+                      fill="#39D353" stroke="#39D353">
                   <animate attributeName="opacity" values="0.82;1;0.82" dur="3.8s" begin="0.83s" repeatCount="indefinite"/>
                 </rect>
 
                 <rect x="656" y="643" width="10" height="10" rx="2"
-                      fill="#161B22" stroke="#21262D">
+                      fill="#39D353" stroke="#39D353">
                   <animate attributeName="opacity" values="0.82;1;0.82" dur="3.8s" begin="0.86s" repeatCount="indefinite"/>
                 </rect>
 
                 <rect x="656" y="656" width="10" height="10" rx="2"
-                      fill="#161B22" stroke="#21262D">
+                      fill="#006D32" stroke="#26A641">
                   <animate attributeName="opacity" values="0.82;1;0.82" dur="3.8s" begin="0.89s" repeatCount="indefinite"/>
                 </rect>
 
@@ -1697,17 +1697,17 @@
                 </rect>
 
                 <rect x="670" y="630" width="10" height="10" rx="2"
-                      fill="#39D353" stroke="#39D353">
+                      fill="#161B22" stroke="#21262D">
                   <animate attributeName="opacity" values="0.82;1;0.82" dur="3.8s" begin="0.85s" repeatCount="indefinite"/>
                 </rect>
 
                 <rect x="670" y="643" width="10" height="10" rx="2"
-                      fill="#39D353" stroke="#39D353">
+                      fill="#161B22" stroke="#21262D">
                   <animate attributeName="opacity" values="0.82;1;0.82" dur="3.8s" begin="0.88s" repeatCount="indefinite"/>
                 </rect>
 
                 <rect x="670" y="656" width="10" height="10" rx="2"
-                      fill="#006D32" stroke="#26A641">
+                      fill="#161B22" stroke="#21262D">
                   <animate attributeName="opacity" values="0.82;1;0.82" dur="3.8s" begin="0.91s" repeatCount="indefinite"/>
                 </rect>
 
